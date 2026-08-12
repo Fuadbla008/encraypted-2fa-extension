@@ -3,7 +3,7 @@
 }
 
 body {
-  width: 320px;             /* পপআপের স্থির প্রস্থ */
+  width: 320px;
   min-height: 450px;
   margin: 0;
   padding: 16px;
@@ -11,7 +11,7 @@ body {
   font-size: 14px;
   color: #1e1e1e;
   background: #ffffff;
-  overflow-x: hidden;       /* অনুভূমিক স্ক্রল আটকানো */
+  overflow-x: hidden;
 }
 
 h2 {
@@ -159,7 +159,7 @@ button.danger {
   border-radius: 8px;
   width: 90%;
   max-width: 280px;
-  max-height: 80vh;          /* পপআপের ভেতরে স্ক্রল */
+  max-height: 80vh;
   overflow-y: auto;
   box-shadow: 0 10px 25px rgba(0,0,0,0.3);
 }

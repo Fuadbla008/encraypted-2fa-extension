@@ -293,7 +293,7 @@ function parseOTPParameters(bytes) {
   let secret = null;
   let name = '';
   let issuer = '';
-  // defaults: algorithm=SHA1(1), digits=6(1), type=TOTP(2) – we ignore for now
+  // defaults: algorithm=SHA1(1), digits=6(1), type=TOTP(2) – ignore them
   let pos = 0;
 
   while (pos < bytes.length) {
@@ -327,7 +327,7 @@ function parseOTPParameters(bytes) {
           pos = skipField(bytes, pos, wireType);
         }
         break;
-      // fields 4,5,6 are varint (algorithm, digits, type) – we ignore them
+      // fields 4,5,6 are varint (algorithm, digits, type) ignore them
       default:
         pos = skipField(bytes, pos, wireType);
     }
