@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div id="login-screen">
+    <h2>Master Password</h2>
+    <p id="setup-msg" style="display:none;">First time? Set your master password.</p>
+    <input type="password" id="master-password" placeholder="Master Password" autofocus>
+    <input type="password" id="confirm-password" placeholder="Confirm Password" style="display:none;">
+    <button id="login-btn">Unlock</button>
+    <p id="error-msg" class="error"></p>
+    <div id="reset-area" style="display:none;">
+      <hr>
+      <button id="reset-vault-btn" class="danger">Reset Vault (All data lost)</button>
+    </div>
+  </div>
+
+  <div id="vault-screen" style="display:none;">
+    <div class="header">
+      <h2>🔐 Your Codes</h2>
+      <button id="lock-btn">🔒 Lock</button>
+    </div>
+    <button id="add-account-btn" class="primary">+ Add Account</button>
+    <div id="accounts-list"></div>
+    <div id="empty-message" style="display:none;">No accounts added yet.</div>
+    <hr>
+    <div class="tools">
+      <button id="export-btn">⬇️ Export Backup</button>
+      <button id="import-btn">⬆️ Import Backup</button>
+      <input type="file" id="import-file" accept=".json" style="display:none;">
+    </div>
+  </div>
+
+  <!-- Add Account Modal -->
+  <div id="add-modal" class="modal" style="display:none;">
+    <div class="modal-content">
+      <h3>Add Account</h3>
+      <label for="add-issuer">Issuer (optional)</label>
+      <input type="text" id="add-issuer" placeholder="e.g., Google">
+      <label for="add-account">Account Name</label>
+      <input type="text" id="add-account" placeholder="user@example.com">
+      <label for="add-secret">Secret (Base32)</label>
+      <input type="text" id="add-secret" placeholder="JBSWY3DPEHPK3PXP">
+      <label for="add-uri">OR paste otpauth:// URI</label>
+      <textarea id="add-uri" rows="2" placeholder="otpauth://totp/..."></textarea>
+      <div class="modal-actions">
+        <button id="parse-uri-btn">Parse URI</button>
+        <button id="save-account-btn" class="primary">Save</button>
+        <button id="cancel-add-btn">Cancel</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="base32.js"></script>
+  <script src="crypto-utils.js"></script>
+  <script src="totp.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

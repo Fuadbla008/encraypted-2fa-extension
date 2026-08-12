@@ -1,0 +1,177 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  width: 320px;             /* পপআপের স্থির প্রস্থ */
+  min-height: 450px;
+  margin: 0;
+  padding: 16px;
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 14px;
+  color: #1e1e1e;
+  background: #ffffff;
+  overflow-x: hidden;       /* অনুভূমিক স্ক্রল আটকানো */
+}
+
+h2 {
+  margin: 0 0 12px 0;
+  font-size: 1.2em;
+}
+
+h3 {
+  margin: 0 0 8px 0;
+}
+
+label {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 0.9em;
+  color: #555;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 48px;
+}
+
+button {
+  cursor: pointer;
+  padding: 8px 14px;
+  margin: 4px 2px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background: #f5f5f5;
+  font-size: 13px;
+  color: #333;
+}
+
+button.primary {
+  background: #007bff;
+  color: white;
+  border-color: #007bff;
+}
+
+button.danger {
+  background: #ffdddd;
+  border-color: #ffaaaa;
+  color: #b00;
+}
+
+.error {
+  color: red;
+  font-size: 0.9em;
+  margin: 8px 0;
+}
+
+/* ----- Login Screen ----- */
+#login-screen input {
+  margin-bottom: 10px;
+}
+
+#reset-area {
+  margin-top: 12px;
+}
+
+/* ----- Vault Screen ----- */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+#add-account-btn {
+  width: 100%;
+  margin: 0 0 12px 0;
+}
+
+.account-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f7f9fc;
+  border: 1px solid #e0e6ed;
+  padding: 10px 12px;
+  margin-bottom: 8px;
+  border-radius: 6px;
+}
+
+.account-info {
+  flex: 1;
+}
+
+.code {
+  font-family: 'Courier New', monospace;
+  font-size: 1.3em;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin: 4px 0;
+  color: #007bff;
+}
+
+.timer {
+  font-size: 0.8em;
+  color: #888;
+}
+
+.account-row button {
+  padding: 4px 8px;
+  margin: 0 2px;
+  font-size: 1.1em;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.tools {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+/* ----- Modal ----- */
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  width: 90%;
+  max-width: 280px;
+  max-height: 80vh;          /* পপআপের ভেতরে স্ক্রল */
+  overflow-y: auto;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+.modal-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 12px;
+}
+
+.modal-actions button {
+  flex: 1;
+  min-width: 70px;
+}

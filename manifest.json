@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Zero-Knowledge TOTP",
+  "version": "1.0.0",
+  "description": "Encrypted offline 2FA code generator (AES-256-GCM, PBKDF2)",
+  "permissions": ["storage", "clipboardWrite"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "2FA Codes"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
